@@ -1,0 +1,7 @@
+# Exemplo sintético e fictício: coordenadas inventadas, de números
+# redondos, sem relação com imóvel, pessoa ou lugar real.
+# Formato: nome;latitude;longitude (graus decimais)
+P1;0,000;0,000
+P2;0,000;0,001
+P3;0,001;0,001
+P4;0,001;0,000
