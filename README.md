@@ -160,3 +160,8 @@ usar em trabalho real com uma segunda fonte.
 ## Licença
 
 MIT, ver `LICENSE`. Ver também `NOTICE`.
+
+
+## Governança — Congelado como referência (2026-12-26)
+
+Este repositório está **congelado como referência**. A fonte única ativa para perímetro/geo é **`veritax-web`**.
