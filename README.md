@@ -5,7 +5,7 @@ polígono a partir de uma lista de pontos nomeados, gera um memorial
 descritivo em texto e exporta KML. Python 3.10 ou mais novo, somente
 biblioteca padrão: nada para instalar, nenhuma rede, nenhuma conta.
 
-O problema que resolve é pequeno e concreto: conferir, a partir das
+Fiz para uma conferência pequena e concreta: a partir das
 coordenadas dos vértices, quanto mede um perímetro e qual é a área
 sobre o elipsoide, sem abrir um SIG completo e sem depender de
 serviço externo.
@@ -152,9 +152,9 @@ sem eles, a leitura levanta erro, como na linha de comando.
 
 ## Manutenção
 
-Projeto mantido por hobby, sem suporte, sem garantia e sem prazo de
-resposta. Correções e sugestões são bem-vindas, mas podem ficar sem
-resposta por tempo indeterminado. Confira qualquer número que for
+Postei como está, sem suporte, sem garantia e sem prazo de resposta.
+Correções e sugestões são bem-vindas, mas podem ficar sem resposta
+por tempo indeterminado. Confira qualquer número que for
 usar em trabalho real com uma segunda fonte.
 
 ## Licença
