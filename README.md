@@ -24,6 +24,11 @@ serviço externo.
 - Não faz: desenho em mapa, edição de vértices, conversão para
   outros sistemas de referência além do descrito abaixo, nem
   qualquer juízo sobre confrontantes, titularidade ou registro.
+- Identificação do imóvel não é presumida: este cálculo não consulta
+  CIB/Sinter nem cadastro imobiliário municipal/SNCR do Incra, e o
+  polígono informado não prova inscrição, valor de referência ou
+  vinculação do redutor de ajuste (Atos Conjuntos RFB/CGIBS nº 11 e
+  nº 30/2026). Quem chama declara a identificação fora daqui.
 
 ## Como rodar
 
